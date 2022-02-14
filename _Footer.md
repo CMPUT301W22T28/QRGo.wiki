@@ -3,7 +3,7 @@ We have compiled a Story-board of the application we intend to create:
 [cmput301_part2_board.pdf](https://github.com/CMPUT301W22T28/QRGo/files/8058141/cmput301_part2_board.pdf)
 
 
-Here are the initial proposed class responsibilities in the form of CRC cards:
+Here are the initial proposed object oriented analysis of our application in the form of CRC cards:
 
 [CRC_QRGo.pdf](https://github.com/CMPUT301W22T28/QRGo/files/8058150/CRC_QRGo.pdf)
 
