@@ -1,4 +1,4 @@
-We have compiled a Story-board of the application we intend to create:
+We have compiled a Story-board of the application we intend to create the following:
 
 [cmput301_part2_board.pdf](https://github.com/CMPUT301W22T28/QRGo/files/8058141/cmput301_part2_board.pdf)
 
