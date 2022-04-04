@@ -23,5 +23,7 @@ Here is the updated mockup of the project (green notes indicate completion):
 
 [halfway_checkpoint_storboard.pdf](https://github.com/CMPUT301W22T28/QRGo/files/8248535/halfway_checkpoint_storboard.pdf)
 
+## Post Final Checkpoint
+
 
 
